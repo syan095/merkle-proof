@@ -1,0 +1,10 @@
+[package]
+name = "merkle-proof"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.99"
+hex = "0.4.3"
+parity-scale-codec = { version = "3.7.5", features = ["derive"] }
+sha2 = "0.10.9"
